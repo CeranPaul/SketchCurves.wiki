@@ -1,0 +1,5 @@
+Each segment of a sketch perimeter adheres to the PenCurve protocol. Curve classes will include: LineSeg; CircleArc; EllipseArc; and Cubic. EllipseArc is particularly useful for representing alphabetic profiles.
+
+The Curve protocol includes a member variable 'PenType' that is an enum. Examples could be: Default; Boundary; Selected; Error; or Warning. Should the curves be displayed on the screen, the enum serves to select the pen color, pen thickness, and line style.  The ViewController (Easel2D in this case) needs to be coordinated to use the desired pen characteristics for each enum type that has been set up for a project.
+
+'Extent' is another member variable that records the orthogonal volume that contains the curve. For a collection of curves, the combined volume can be used to determine scaling when displaying the curves.

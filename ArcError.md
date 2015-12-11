@@ -1,3 +1,3 @@
 This gets thrown in response to bad init parameters.
-![](www.cerandm.com/illus/ArcError.png)
+![Illustration of error case](www.cerandm.com/illus/ArcError.png)
 Points A and B need to be be equidistant from the center (as shown in the upper part of the illustration) to make a legitimate arc.  When points are NOT equidistant from the center (lower half), the init detects this, and throws the error. 

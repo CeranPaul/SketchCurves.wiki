@@ -1,1 +1,1 @@
-SketchCurves is a collection of Swift classes to enable the use of 2D sketches.  All entities work in 3D - generally the z (or k) component can be ignored.  Entities currently implemented are point, vector, arc, and line segment.
+SketchCurves is a collection of Swift classes to enable the use of 2D sketches.  All entities work in 3D - generally the z (or k) component can be ignored.  Entities currently implemented are point, vector, arc, single cubic curve (not a spline) and line segment.

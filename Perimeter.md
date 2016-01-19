@@ -1,0 +1,1 @@
+This is the class that is the desired result of drawing.  Hopefully it has a single closed branch.  At the moment, there is not a way to have cutouts.  The functions in the class are incomplete.

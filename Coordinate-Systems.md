@@ -1,0 +1,1 @@
+ It is often convenient to work in a local coordinate system, or CSYS.  This [Class](http://www.cerandm.com/SketchCurves/ref/Classes/CoordinateSystem.html) enables you to construct a coordinate system and generate transforms to and from the global coordinates.   It has three orthogonal axes. No attempt was made to do a cylindrical or spherical CSYS.

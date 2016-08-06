@@ -1,0 +1,1 @@
+One error (and a test) is for three points to be separate.  This is useful when building a Plane or a triangle to be used in an STL file.

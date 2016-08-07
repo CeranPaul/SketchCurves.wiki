@@ -4,3 +4,4 @@ An Arc is defined by: center point, start point, finish point, and a flag to ind
 
 The way the routines currently work, they will blow up if precisely half a circle is used.
 
+![](http://www.cerandm.com/SketchCurves/illus/BadArcs.png)

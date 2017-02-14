@@ -1,0 +1,2 @@
+The choice of units to use is external to this library.  An app's UI needs to specify the units used, and enforce consistency.
+Radians are generally used for angles, since that is what the trig functions use.

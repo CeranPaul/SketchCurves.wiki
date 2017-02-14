@@ -1,4 +1,4 @@
-A simple enum to capture meaning for a PenCurve.  A switch statement in the drawing routine then picks pen color and weight.  
+A simple [enum](http://cerandm.com/SketchCurves/ref/Enums/PenTypes.html) to capture meaning for a PenCurve.  A switch statement in the drawing routine then picks pen color and weight.  
 ''' swift
 
     switch wire.usage  {

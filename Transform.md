@@ -1,0 +1,1 @@
+To scale, rotate, or translate geometric entities, a 4 x 4 [transform](http://cerandm.com/SketchCurves/ref/Classes/Transform.html) can be applied.  This is distinct from a CGAffineTransform, which works on two dimensional geometry.  

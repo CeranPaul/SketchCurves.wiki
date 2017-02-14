@@ -1,0 +1,1 @@
+A parametric curve of order three.  Can have reversals.  Generated from either the Bezier or Hermite form.  Not suitable for representing conics.

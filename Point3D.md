@@ -2,7 +2,7 @@
 # Epsilon
 The precision at which two coordinates will be considered to be equal.  A constant.
 # Functions
-[##Offset](http://cerandm.com/SketchCurves/ref/Structs/Point3D.html#/s:FV9SketchGen7Point3D6offsetFVS_8Vector3DS0_)
+##[Offset](http://cerandm.com/SketchCurves/ref/Structs/Point3D.html#/s:FV9SketchGen7Point3D6offsetFVS_8Vector3DS0_)
 ![](http://cerandm.com/SketchCurves/illus/pointJump.png)
 See also: Transform
 ## Midway

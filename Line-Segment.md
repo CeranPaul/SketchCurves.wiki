@@ -1,0 +1,1 @@
+A finite [wire](http://cerandm.com/SketchCurves/ref/Classes/LineSeg.html) between two points.  A child class of [PenCurve](http://cerandm.com/SketchCurves/ref/Protocols/PenCurve.html).  Is not set up to be Hashable.
